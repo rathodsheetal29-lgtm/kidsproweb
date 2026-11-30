@@ -3,151 +3,641 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy – Kids Pro</title>
-<meta name="description" content="Privacy Policy for Kids Pro, a safe and fun learning and games app for young children.">
-<link rel="icon" href="assets/appicon.png">
+<title>KidsPro – Learn, Play &amp; Grow! | Kids Educational App</title>
+<meta name="description" content="Discover a magical world of learning, creativity and fun with KidsPro. Explore educational activities, magical quizzes, fun games, puzzles, creative painting and story adventures.">
+<link rel="icon" href="/assets/appicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/style.css">
+<style>
+  :root {
+    --purple: #8B5CF6;
+    --purple-light: #F3E8FF;
+    --purple-dark: #6D28D9;
+    --pink-light: #FFE4EC;
+    --card-shadow: 0 12px 30px rgba(110, 40, 217, 0.08);
+  }
+
+  /* Top Navigation */
+  .site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+  }
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+  .nav-brand img {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    border: 2px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .nav-brand-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.18);
+    transition: background 0.2s, transform 0.15s;
+  }
+  .nav-link:hover {
+    background: rgba(255,255,255,0.32);
+    transform: translateY(-2px);
+  }
+  .nav-link.highlight {
+    background: var(--yellow);
+    color: var(--text);
+    box-shadow: 0 3px 0 #dca936;
+  }
+
+  /* Custom Home Hero */
+  .home-hero {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background: linear-gradient(135deg, #FF7A59 0%, #EF476F 35%, #8B5CF6 75%, #4C1D95 100%);
+    padding: 20px 20px 120px;
+    border-radius: 0 0 50% 50%/0 0 54px 54px;
+    text-align: center;
+  }
+  .hero-content {
+    max-width: 820px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-logo-wrap {
+    margin: 20px auto 14px;
+    display: inline-block;
+    position: relative;
+  }
+  .hero-logo-wrap img {
+    width: 120px;
+    height: 120px;
+    border-radius: 30px;
+    border: 5px solid #fff;
+    box-shadow: 0 14px 34px rgba(76, 29, 149, 0.35);
+    background: #fff;
+    animation: floatLogo 4s ease-in-out infinite;
+  }
+  @keyframes floatLogo {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .hero-tagline {
+    display: inline-block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--yellow);
+    background: rgba(0, 0, 0, 0.18);
+    padding: 6px 22px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+  }
+  .home-hero h1 {
+    font-size: clamp(2.4rem, 6.5vw, 3.8rem);
+    color: #fff;
+    margin: 0 0 14px;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  .home-hero p.desc {
+    font-size: 1.18rem;
+    max-width: 660px;
+    margin: 0 auto 28px;
+    line-height: 1.65;
+    opacity: 0.98;
+  }
+  .hero-cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary-3d {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(180deg, #FFDF70 0%, #FFC72C 100%);
+    color: #4A2E00;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 16px 36px;
+    border-radius: 28px;
+    box-shadow: 0 6px 0 #c9930f, 0 14px 25px rgba(0,0,0,0.25);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .btn-primary-3d:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 0 #c9930f, 0 18px 28px rgba(0,0,0,0.3);
+  }
+  .btn-primary-3d:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #c9930f, 0 8px 15px rgba(0,0,0,0.2);
+  }
+  .cta-subnote {
+    font-size: 0.92rem;
+    opacity: 0.92;
+    margin-top: 4px;
+  }
+
+  /* Main Container */
+  .home-wrap {
+    max-width: 1080px;
+    margin: -60px auto 40px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 5;
+  }
+
+  /* Section Title */
+  .section-header {
+    text-align: center;
+    margin: 40px 0 28px;
+  }
+  .section-header h2 {
+    font-size: 2.1rem;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+  .section-header p {
+    font-size: 1.1rem;
+    color: var(--text-2);
+    margin: 0;
+  }
+
+  /* Features Grid */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 22px;
+    margin-bottom: 36px;
+  }
+  .feature-card {
+    background: #fff;
+    border-radius: 26px;
+    padding: 28px 24px;
+    box-shadow: var(--card-shadow);
+    border: 3px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(110, 40, 217, 0.14);
+  }
+  .feature-card.c-blue { border-color: var(--blue-light); }
+  .feature-card.c-pink { border-color: var(--pink-light); }
+  .feature-card.c-purple { border-color: var(--purple-light); }
+  .feature-card.c-yellow { border-color: #FFF3D1; }
+  .feature-card.c-green { border-color: #E2F9F2; }
+  .feature-card.c-orange { border-color: var(--orange-light); }
+
+  .feature-icon-badge {
+    width: 62px;
+    height: 62px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+  }
+  .f-icon-blue { background: #E0F4FF; }
+  .f-icon-pink { background: #FFE4EC; }
+  .f-icon-purple { background: #F3E8FF; }
+  .f-icon-yellow { background: #FFF3D1; }
+  .f-icon-green { background: #E2F9F2; }
+  .f-icon-orange { background: #FFE8E0; }
+
+  .feature-card h3 {
+    font-size: 1.4rem;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .feature-card p {
+    font-size: 1rem;
+    color: var(--text-2);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  /* Screenshots Gallery */
+  .gallery-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 32px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .screenshots-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .screenshot-item {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(7, 59, 76, 0.1);
+    border: 2px solid #EAEFF5;
+    background: #F9FBFC;
+    transition: transform 0.2s ease;
+  }
+  .screenshot-item:hover {
+    transform: scale(1.03);
+  }
+  .screenshot-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* CTA Testing Banner */
+  .testing-banner {
+    background: linear-gradient(135deg, #8B5CF6 0%, #EF476F 60%, #FF7A59 100%);
+    border-radius: 30px;
+    padding: 44px 32px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 16px 36px rgba(139, 92, 246, 0.3);
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+  }
+  .testing-banner::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+  }
+  .testing-banner::after {
+    content: "";
+    position: absolute;
+    bottom: -60px;
+    right: -40px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 209, 102, 0.2);
+  }
+  .testing-banner h2 {
+    color: #fff;
+    font-size: clamp(1.8rem, 4.5vw, 2.5rem);
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .testing-banner p {
+    font-size: 1.12rem;
+    max-width: 600px;
+    margin: 0 auto 24px;
+    opacity: 0.96;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Account Management Section */
+  .manage-account-card {
+    background: #fff;
+    border-radius: 28px;
+    padding: 34px 30px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border-left: 8px solid var(--orange);
+    margin-bottom: 30px;
+  }
+  .manage-text {
+    flex: 1;
+  }
+  .manage-text h2 {
+    font-size: 1.7rem;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+  .manage-text p {
+    margin: 0;
+    color: var(--text-2);
+    font-size: 1.05rem;
+  }
+  .btn-delete-account {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #FFF0ED;
+    color: #D9381E;
+    border: 2px solid #FFC5BC;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    padding: 14px 26px;
+    border-radius: 20px;
+    transition: background 0.15s, transform 0.15s;
+    flex-shrink: 0;
+  }
+  .btn-delete-account:hover {
+    background: #FFE0D9;
+    transform: translateY(-2px);
+  }
+
+  /* Modern Footer */
+  .site-footer {
+    background: #fff;
+    border-top: 2px solid var(--blue-light);
+    padding: 44px 20px 32px;
+    text-align: center;
+    color: var(--text-2);
+  }
+  .footer-logo-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .footer-logo-wrap img {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+  .footer-brand {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .footer-tagline {
+    font-family: 'Fredoka', sans-serif;
+    color: var(--orange);
+    font-size: 1.1rem;
+    margin: 0 0 20px;
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    margin-bottom: 24px;
+  }
+  .footer-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: color 0.15s;
+  }
+  .footer-links a:hover {
+    color: var(--blue);
+  }
+  .footer-copy {
+    font-size: 0.9rem;
+    color: #8E92A4;
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .site-nav {
+      flex-direction: column;
+      gap: 14px;
+      padding: 12px 16px;
+    }
+    .manage-account-card {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 24px 20px;
+    }
+    .btn-delete-account {
+      width: 100%;
+      justify-content: center;
+      margin-top: 10px;
+    }
+    .home-hero {
+      padding: 16px 16px 90px;
+    }
+    .hero-logo-wrap img {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+    }
+    .btn-primary-3d {
+      width: 100%;
+      padding: 16px 20px;
+      font-size: 1.15rem;
+    }
+    .screenshots-row {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>
 </head>
 <body>
-<header class="hero">
-  <img src="assets/appicon.png" alt="Kids Pro app icon">
-  <h1>Privacy Policy</h1>
-  <p>Kids Pro is a happy place to learn, play and create. Here is how we keep your family’s information safe.</p>
-  <span class="badge">Last updated: 26 November 2026</span>
+
+<!-- Top Navigation -->
+<header class="home-hero">
+  <nav class="site-nav">
+    <a href="/" class="nav-brand">
+      <img src="/assets/appicon.png" alt="KidsPro Logo">
+      <span class="nav-brand-title">KidsPro</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features" class="nav-link">Features</a>
+      <a href="#testing" class="nav-link highlight">Get App</a>
+      <a href="/delete-account" class="nav-link">Delete Account</a>
+      <a href="/privacy-policy" class="nav-link">Privacy</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-logo-wrap">
+      <img src="/assets/appicon.png" alt="KidsPro App Icon">
+    </div>
+    <div class="hero-tagline">Learn, Play &amp; Grow!</div>
+    <h1>Welcome to KidsPro!</h1>
+    <p class="desc">
+      Discover a magical world of learning, creativity and fun with KidsPro. Explore exciting educational activities, magical quizzes, fun games, puzzles, creative painting and amazing story adventures designed for little explorers.
+    </p>
+
+    <div class="hero-cta-group">
+      <a 
+        href="https://play.google.com/apps/internaltest/4699618523903189103" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="btn-primary-3d"
+      >
+        <span>🚀</span> Join KidsPro Testing
+      </a>
+      <span class="cta-subnote">Join our testing program to explore KidsPro.</span>
+    </div>
+  </div>
 </header>
 
-<main class="wrap">
+<main class="home-wrap">
 
-  <section class="card promise">
-    <h2><span class="ico">🛡️</span>Our promise to families</h2>
-    <ul>
-      <li>We designed Kids Pro for young children and for use together with a parent or guardian.</li>
-      <li>We <strong>do not sell</strong> personal information.</li>
-      <li>Ads shown in the app are <strong>child-directed and rated G</strong>, with no personalised advertising.</li>
-      <li>You can ask us to delete your data at any time.</li>
-    </ul>
+  <!-- 3. App Features Section -->
+  <section class="section-header" id="features">
+    <h2>✨ Exciting App Features</h2>
+    <p>Specially crafted to spark curiosity, boost intelligence and inspire young minds!</p>
   </section>
 
-  <section class="card">
-    <h2><span class="ico">📖</span>Contents</h2>
-    <nav class="toc">
-      <a href="#about">About</a><a href="#collect">What we collect</a><a href="#use">How we use it</a>
-      <a href="#third">Third parties</a><a href="#ads">Ads</a><a href="#children">Children</a>
-      <a href="#storage">Storage &amp; security</a><a href="#rights">Your rights</a>
-      <a href="#delete">Delete data</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
-    </nav>
-  </section>
-
-  <section class="card" id="about">
-    <h2><span class="ico">👋</span>About this policy</h2>
-    <p>This Privacy Policy explains how <strong>Kids Pro</strong> (“the app”, “we”, “us”) handles information when you use our mobile application on Android and iOS. By using the app you agree to the practices described here. Parents and guardians should read this policy before letting a child use the app.</p>
-  </section>
-
-  <section class="card" id="collect">
-    <h2><span class="ico">🧸</span>Information we collect</h2>
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th>Information</th><th>Why we need it</th><th>Where it lives</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Account details</strong> – email address and sign-in credentials, or your Google account name, email and ID if you choose “Sign in with Google”</td><td>To create and secure the account, and to sync progress</td><td>Firebase Authentication</td></tr>
-        <tr><td><strong>Profile</strong> – display name (it can be a nickname), avatar picture, stars and points earned in each section (Learning, Music, Puzzle, Quiz, Games), and saved artwork</td><td>To show progress and rewards and to keep your drawings</td><td>On your device and Cloud Firestore</td></tr>
-        <tr><td><strong>Photos</strong> – only if you choose a profile picture from the camera or gallery</td><td>To set an avatar</td><td>Stored on your device; we do not upload the image file to our servers</td></tr>
-        <tr><td><strong>App settings</strong> – sound, time limit and similar preferences</td><td>To remember your choices</td><td>On your device</td></tr>
-        <tr><td><strong>Device &amp; advertising data</strong> – advertising ID, device type, OS version, approximate region, IP address (collected by Google AdMob)</td><td>To deliver and measure child-directed ads</td><td>Processed by Google</td></tr>
-        <tr><td><strong>Diagnostics</strong> – technical identifiers produced by Firebase services</td><td>To keep the app working and secure</td><td>Processed by Google/Firebase</td></tr>
-      </tbody>
-    </table>
+  <div class="features-grid">
+    <!-- Feature 1 -->
+    <div class="feature-card c-blue">
+      <div class="feature-icon-badge f-icon-blue">🌍</div>
+      <h3>Learning World</h3>
+      <p>Engaging early-learning activities including alphabets, phonics, numbers, animals and everyday vocabulary.</p>
     </div>
-    <p style="margin-top:14px">We do <strong>not</strong> collect precise location, contacts, microphone recordings, or payment information.</p>
+
+    <!-- Feature 2 -->
+    <div class="feature-card c-purple">
+      <div class="feature-icon-badge f-icon-purple">🪄</div>
+      <h3>Magic Quiz</h3>
+      <p>Delightful interactive quizzes that test memory, animal knowledge, shapes and colors with instant cheerful rewards.</p>
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="feature-card c-yellow">
+      <div class="feature-icon-badge f-icon-yellow">🎮</div>
+      <h3>Fun Games</h3>
+      <p>Safe, ad-friendly and age-appropriate mini-games that boost reflexes, motor skills and quick thinking.</p>
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="feature-card c-pink">
+      <div class="feature-icon-badge f-icon-pink">🎨</div>
+      <h3>Magic Paint</h3>
+      <p>Vibrant digital coloring pages and freehand drawing tools to let children's imagination bloom in full color.</p>
+    </div>
+
+    <!-- Feature 5 -->
+    <div class="feature-card c-green">
+      <div class="feature-icon-badge f-icon-green">🧩</div>
+      <h3>Puzzle Games</h3>
+      <p>Fun visual brain-teasers, pattern matching and jigsaw puzzles designed to build cognitive reasoning skills.</p>
+    </div>
+
+    <!-- Feature 6 -->
+    <div class="feature-card c-orange">
+      <div class="feature-icon-badge f-icon-orange">📖</div>
+      <h3>Magic Story Book Maker</h3>
+      <p>Interactive story adventures and child-friendly tales that inspire a lifelong love for reading and creativity.</p>
+    </div>
+  </div>
+
+  <!-- Screenshots Gallery Section -->
+  <section class="gallery-card">
+    <h2 style="font-size: 1.7rem; color: var(--text); margin-bottom: 6px;">📱 Sneak Peek Inside KidsPro</h2>
+    <p style="color: var(--text-2); margin: 0;">Designed with high-contrast colors, big playful buttons and cheerful animations.</p>
+    
+    <div class="screenshots-row">
+      <div class="screenshot-item">
+        <img src="/assets/KidsPro_PlayStore_01.png" alt="KidsPro App Screen 1" loading="lazy">
+      </div>
+      <div class="screenshot-item">
+        <img src="/assets/KidsPro_PlayStore_02.png" alt="KidsPro App Screen 2" loading="lazy">
+      </div>
+      <div class="screenshot-item">
+        <img src="/assets/KidsPro_PlayStore_03.png" alt="KidsPro App Screen 3" loading="lazy">
+      </div>
+      <div class="screenshot-item">
+        <img src="/assets/KidsPro_PlayStore_04.png" alt="KidsPro App Screen 4" loading="lazy">
+      </div>
+      <div class="screenshot-item">
+        <img src="/assets/KidsPro_PlayStore_05.png" alt="KidsPro App Screen 5" loading="lazy">
+      </div>
+    </div>
   </section>
 
-  <section class="card" id="use">
-    <h2><span class="ico">🎈</span>How we use information</h2>
-    <ul>
-      <li>To provide the app’s learning, music, puzzle, quiz and game features.</li>
-      <li>To save and restore progress, stars and artwork across sessions and devices.</li>
-      <li>To authenticate users and protect against misuse.</li>
-      <li>To show age-appropriate ads that help keep the app free.</li>
-      <li>To read stories and lessons aloud using text-to-speech, and to generate short child-friendly stories and quiz questions.</li>
-      <li>To fix bugs and improve the app.</li>
-    </ul>
+  <!-- 4. Get KidsPro App Section -->
+  <section class="testing-banner" id="testing">
+    <h2>🚀 Be an Early KidsPro Explorer!</h2>
+    <p>
+      We are actively improving KidsPro with early feedback from parents, educators, and children. Join our Google Play internal test track today!
+    </p>
+    <div class="hero-cta-group">
+      <a 
+        href="https://play.google.com/apps/internaltest/4699618523903189103" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="btn-primary-3d"
+      >
+        <span>🌟</span> Join KidsPro Testing
+      </a>
+      <span class="cta-subnote" style="margin-top: 8px;">Join our testing program to explore KidsPro.</span>
+    </div>
   </section>
 
-  <section class="card" id="third">
-    <h2><span class="ico">🤝</span>Third-party services</h2>
-    <p>The app uses the following services. Each has its own privacy policy.</p>
-    <ul>
-      <li><strong>Firebase (Google)</strong> – Authentication and Cloud Firestore. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy</a></li>
-      <li><strong>Google Sign-In</strong> – optional account login. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a></li>
-      <li><strong>Google AdMob</strong> – child-directed advertising. <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Privacy</a></li>
-      <li><strong>OpenAI</strong> – generates short stories. Only the chosen story options (for example a hero and a place) are sent; no name, email or other personal details. <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy</a></li>
-      <li><strong>ElevenLabs</strong> – converts lesson text into a spoken voice. Only the lesson text is sent. <a href="https://elevenlabs.io/privacy" target="_blank" rel="noopener">Privacy</a></li>
-      <li><strong>Open Trivia Database</strong> – supplies quiz questions. Only the quiz category and difficulty are requested. <a href="https://opentdb.com/" target="_blank" rel="noopener">Website</a></li>
-    </ul>
-  </section>
-
-  <section class="card" id="ads">
-    <h2><span class="ico">📺</span>Advertising</h2>
-    <p>The app shows ads through Google AdMob. We set every ad request to <strong>“tag for child-directed treatment”</strong> and restrict content to <strong>maturity rating G</strong>. This means no personalised (interest-based) ads, and ad partners may only collect limited data needed to serve and measure ads. We do not allow behavioural advertising to children.</p>
-  </section>
-
-  <section class="card" id="children">
-    <h2><span class="ico">🧒</span>Children’s privacy</h2>
-    <p>Kids Pro is made for young children, and we take their privacy seriously. We follow applicable laws including COPPA (US), the GDPR (including GDPR-K) and the Google Play Families Policy and Apple Kids Category guidelines.</p>
-    <ul>
-      <li>We ask for the minimum information needed. A child’s display name can be a nickname rather than a real name.</li>
-      <li>Account creation and sign-in are intended for a <strong>parent or guardian</strong>.</li>
-      <li>The app contains no chat, social features, or links that let children share information with strangers.</li>
-      <li>We do not knowingly collect more information from a child than is needed for the app to work.</li>
-    </ul>
-    <p>If you believe a child has given us personal information you did not approve, contact us and we will delete it promptly.</p>
-  </section>
-
-  <section class="card" id="storage">
-    <h2><span class="ico">🔒</span>Storage, retention &amp; security</h2>
-    <p>Data is transmitted over encrypted (HTTPS/TLS) connections and stored with Google Firebase, which applies industry-standard security. Data kept on your device (settings, avatar image, drawings) stays there until you clear it or uninstall the app. Cloud data is kept while your account is active and removed when you delete your profile or ask us to. No system is perfectly secure, but we work hard to protect your information.</p>
-  </section>
-
-  <section class="card" id="rights">
-    <h2><span class="ico">⭐</span>Your rights &amp; choices</h2>
-    <ul>
-      <li><strong>Access &amp; correction</strong> – view and edit the name and avatar in the Profile screen.</li>
-      <li><strong>Deletion</strong> – use <em>Profile → Delete Profile</em> in the app, or contact us.</li>
-      <li><strong>Camera &amp; photos</strong> – permission is requested only when picking an avatar and can be turned off in device settings.</li>
-      <li><strong>Ad ID</strong> – reset or remove your device’s advertising ID in system settings.</li>
-      <li>Depending on where you live (EU/UK, California, etc.) you may also have the right to data portability, to object to or restrict processing, and to complain to your local data-protection authority.</li>
-    </ul>
-  </section>
-
-  <section class="card" id="delete">
-    <h2><span class="ico">🗑️</span>Deleting your data</h2>
-    <p>To remove your account and the data stored in the cloud:</p>
-    <ul>
-      <li>Open the app, go to <strong>Profile → Delete Profile</strong>, or</li>
-      <li>Email us (see below) from the address used for sign-in with the subject <em>“Delete my data”</em>. We will erase your account, profile and progress within <strong>30 days</strong>.</li>
-    </ul>
-    <p>Data on your device is removed by uninstalling the app.</p>
-  </section>
-
-  <section class="card" id="changes">
-    <h2><span class="ico">📝</span>Changes to this policy</h2>
-    <p>We may update this policy from time to time. The “Last updated” date at the top shows the latest version. If changes are significant we will let you know in the app or on this page.</p>
-  </section>
-
-  <section class="card" id="contact">
-    <h2><span class="ico">💌</span>Contact us</h2>
-    <p>Questions about privacy or your child’s data? We’d love to help.</p>
-    <p><a class="btn" href="mailto:rishimagicbag03@gmail.com">rishimagicbag03@gmail.com</a></p>
+  <!-- 5. Account Deletion Section -->
+  <section class="manage-account-card">
+    <div class="manage-text">
+      <h2>Manage Your Account</h2>
+      <p>Need to delete your KidsPro account? Follow our simple account deletion instructions.</p>
+    </div>
+    <a href="/delete-account" class="btn-delete-account">
+      <span>🗑️</span> Delete Account
+    </a>
   </section>
 
 </main>
 
-<footer>
-  <p>© 2026 Kids Pro. Made with ❤️ for little explorers.</p>
-  <a href="#top" onclick="window.scrollTo({top:0});return false">Back to top ↑</a>
+<!-- 6. Footer -->
+<footer class="site-footer">
+  <div class="footer-logo-wrap">
+    <img src="/assets/appicon.png" alt="KidsPro Logo">
+    <span class="footer-brand">KidsPro</span>
+  </div>
+  <div class="footer-tagline">Learn, Play &amp; Grow!</div>
+
+  <nav class="footer-links">
+    <a href="/">Home</a>
+    <a href="/delete-account">Delete Account</a>
+    <a href="/privacy-policy">Privacy Policy</a>
+    <a href="https://play.google.com/apps/internaltest/4699618523903189103" target="_blank" rel="noopener noreferrer">Join Testing</a>
+  </nav>
+
+  <p class="footer-copy">Copyright © 2026 KidsPro</p>
 </footer>
+
 </body>
 </html>

@@ -7,6 +7,10 @@
       {
         "source": "/delete-account",
         "destination": "/delete-account.html"
+      },
+      {
+        "source": "/privacy-policy",
+        "destination": "/privacy-policy.html"
       }
     ],
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
