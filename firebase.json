@@ -3,6 +3,12 @@
     "site": "kidspro-f2e8c",
     "public": "public",
     "cleanUrls": true,
+    "rewrites": [
+      {
+        "source": "/delete-account",
+        "destination": "/delete-account.html"
+      }
+    ],
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "headers": [
       {

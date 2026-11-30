@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete Your KidsPro Account – Kids Pro</title>
+<meta name="description" content="Request permanent deletion of your KidsPro account and associated personal data. Follow our in-app instructions or submit an account deletion request online.">
+<link rel="icon" href="/assets/appicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+  /* Form & Interactive Styles */
+  .step-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+  .step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 14px;
+    background: #FAFCFE;
+    border: 1px solid var(--blue-light);
+    border-radius: 16px;
+    padding: 14px 18px;
+  }
+  .step-num {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: #fff;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    font-size: 0.95rem;
+  }
+  .step-text {
+    flex: 1;
+    margin-top: 3px;
+  }
+  .step-text strong {
+    color: var(--text);
+  }
+  .form-group {
+    margin-bottom: 18px;
+  }
+  .form-label {
+    display: block;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .form-label .req {
+    color: var(--pink);
+  }
+  .form-label .opt {
+    color: var(--text-2);
+    font-weight: 400;
+    font-size: 0.85rem;
+  }
+  .form-input, .form-textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #D9EAF2;
+    border-radius: 14px;
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 16px;
+    color: var(--text);
+    background: #FAFCFE;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .form-input:focus, .form-textarea:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(17,138,178,.15);
+    background: #fff;
+  }
+  .form-textarea {
+    resize: vertical;
+    min-height: 90px;
+  }
+  .checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 20px 0;
+    background: var(--orange-light);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .checkbox-group input[type="checkbox"] {
+    margin-top: 4px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--orange);
+    cursor: pointer;
+  }
+  .checkbox-group label {
+    font-size: 0.92rem;
+    color: var(--text);
+    cursor: pointer;
+    line-height: 1.5;
+  }
+  .form-note {
+    font-size: 0.88rem;
+    color: var(--text-2);
+    margin-top: 14px;
+    line-height: 1.5;
+  }
+  .form-feedback {
+    display: none;
+    margin-top: 18px;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .feedback-info {
+    display: block;
+    background: #E8F7FF;
+    border: 2px solid var(--blue);
+    color: var(--text);
+  }
+  .btn-submit {
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    text-align: center;
+    font-size: 1.05rem;
+    padding: 14px 28px;
+  }
+  .btn-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+  }
+  .badge-danger {
+    background: var(--pink);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+  }
+  .nav-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 14px;
+    color: var(--blue);
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .nav-back:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="/assets/appicon.png" alt="Kids Pro app icon">
+  <h1>Delete Your KidsPro Account</h1>
+  <p>Learn how to permanently delete your KidsPro account, child profiles, and associated personal data.</p>
+  <span class="badge">Account Deletion &amp; Data Rights</span>
+</header>
+
+<main class="wrap">
+
+  <a href="/" class="nav-back">← Back to Privacy Policy</a>
+
+  <!-- 1. Introduction -->
+  <section class="card" id="intro">
+    <h2><span class="ico">🛡️</span>1. Introduction</h2>
+    <p>At <strong>Kids Pro</strong>, we respect your privacy and family data rights. KidsPro users, parents, and legal guardians can request the permanent deletion of their account, child profiles, and all associated personal data at any time.</p>
+    <p>Once deleted, your account cannot be recovered. All accumulated achievements, learning progress, star rewards, and saved artwork will be permanently erased.</p>
+  </section>
+
+  <!-- 2. In-App Deletion Instructions -->
+  <section class="card" id="app-instructions">
+    <h2><span class="ico">📱</span>2. Delete Account Instructions (In-App)</h2>
+    <p>If you have the KidsPro app installed on your Android or iOS device, the fastest way to delete your account and profile is directly from within the app:</p>
+    
+    <ol class="step-list">
+      <li class="step-item">
+        <div class="step-num">1</div>
+        <div class="step-text">Open the <strong>KidsPro</strong> app on your mobile device.</div>
+      </li>
+      <li class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-text">Go to <strong>My Profile</strong> from the main app screen.</div>
+      </li>
+      <li class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-text">Open <strong>Settings</strong> (tap the gear icon).</div>
+      </li>
+      <li class="step-item">
+        <div class="step-num">4</div>
+        <div class="step-text">Select <strong>Delete Profile</strong>.</div>
+      </li>
+      <li class="step-item">
+        <div class="step-num">5</div>
+        <div class="step-text"><strong>Confirm the deletion request</strong> when prompted. Your account and cloud profile data will be permanently removed.</div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 3. Request Account Deletion (Web Form) -->
+  <section class="card" id="request-form">
+    <h2><span class="ico">📝</span>3. Request Account Deletion</h2>
+    <p>If you no longer have access to the KidsPro app, uninstalled the app, or are unable to log in, you can submit an account deletion request using the form below:</p>
+
+    <form id="deletionForm" onsubmit="handleDeletionSubmit(event)">
+      <div class="form-group">
+        <label class="form-label" for="userEmail">
+          Registered Email Address <span class="req">*</span>
+        </label>
+        <input 
+          type="email" 
+          id="userEmail" 
+          name="email" 
+          class="form-input" 
+          placeholder="e.g. parent@example.com" 
+          required 
+          autocomplete="email"
+        >
+        <div class="form-note">Must match the email address associated with your KidsPro account or Google Sign-In.</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="userName">
+          Child / Profile Username <span class="opt">(Optional)</span>
+        </label>
+        <input 
+          type="text" 
+          id="userName" 
+          name="username" 
+          class="form-input" 
+          placeholder="e.g. Explorer Tim" 
+          autocomplete="name"
+        >
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="deleteReason">
+          Reason for Deletion <span class="opt">(Optional)</span>
+        </label>
+        <textarea 
+          id="deleteReason" 
+          name="reason" 
+          class="form-textarea" 
+          placeholder="Tell us why you are deleting the account (optional feedback)"
+        ></textarea>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="confirmCheckbox" name="confirm" required>
+        <label for="confirmCheckbox">
+          <strong>I confirm that I am the account owner or legal guardian.</strong> I understand that submitting this request will permanently delete my KidsPro account, child profiles, learning scores, rewards, and artwork, and that this action is irreversible.
+        </label>
+      </div>
+
+      <button type="submit" id="submitBtn" class="btn btn-submit">
+        Submit Deletion Request
+      </button>
+    </form>
+
+    <div id="formFeedback" class="form-feedback feedback-info" role="region" aria-live="polite">
+      <strong>Deletion Request Initiated</strong>
+      <p style="margin: 8px 0 0;">An email draft addressed to <a href="mailto:rishimagicbag03@gmail.com">rishimagicbag03@gmail.com</a> has been prepared with your verified details. If your email application did not open automatically, please send your request directly to <strong>rishimagicbag03@gmail.com</strong> with the subject <em>"Delete my data"</em> from your registered account email.</p>
+    </div>
+  </section>
+
+  <!-- 4. Data Deletion Information -->
+  <section class="card" id="data-deletion">
+    <h2><span class="ico">🧸</span>4. Data Deletion Information</h2>
+    <p>When an account deletion request is processed, the following personal data is permanently deleted from our backend systems and databases:</p>
+    
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Specific Data Deleted</th>
+            <th>Storage Location</th>
+            <th>Deletion Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Authentication &amp; Account</strong></td>
+            <td>Registered email address, sign-in credentials, or Google account ID, name, and email authentication tokens.</td>
+            <td>Firebase Authentication</td>
+            <td>Permanently wiped from authentication directory</td>
+          </tr>
+          <tr>
+            <td><strong>Child Profile &amp; Nickname</strong></td>
+            <td>Display name, avatar identifier, and child profile settings.</td>
+            <td>Cloud Firestore</td>
+            <td>Record completely destroyed</td>
+          </tr>
+          <tr>
+            <td><strong>Learning &amp; Activity Progress</strong></td>
+            <td>All stars, badges, and points earned across Learning, Music, Puzzle, Quiz, and Games sections.</td>
+            <td>Cloud Firestore</td>
+            <td>Database documents permanently erased</td>
+          </tr>
+          <tr>
+            <td><strong>Saved Artwork &amp; Drawings</strong></td>
+            <td>User-created drawings and custom creative artwork.</td>
+            <td>Cloud Firestore</td>
+            <td>Removed permanently</td>
+          </tr>
+          <tr>
+            <td><strong>Local Device Data</strong></td>
+            <td>Device sound settings, time-limit controls, cached avatar photos, and local cached content.</td>
+            <td>Device Local Storage</td>
+            <td>Deleted by clearing app data or uninstalling the app</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 5. Data Retention Policy -->
+  <section class="card" id="retention">
+    <h2><span class="ico">🔒</span>5. Data Retention Policy</h2>
+    <p>We believe in strict data minimization. Here is our retention policy regarding deleted accounts:</p>
+    <ul>
+      <li><strong>30-Day Completion Period:</strong> All account credentials, cloud profiles, progress data, and artwork stored in Firebase Authentication and Cloud Firestore are permanently erased within <strong>30 days</strong> of receiving and verifying your request.</li>
+      <li><strong>No Marketing Retention:</strong> KidsPro does not retain any personal information or email addresses for marketing or behavioral advertising.</li>
+      <li><strong>Legal &amp; Security Compliance:</strong> Transient server diagnostics and security logs generated by Google Firebase cloud infrastructure may be held for a limited period solely for fraud prevention, abuse detection, and compliance with statutory obligations before automated deletion.</li>
+      <li><strong>Local Device Residuals:</strong> Because photos and custom drawings stored locally on your device are not uploaded to our servers, uninstalling the KidsPro application or clearing app storage in device settings removes all local residual data immediately.</li>
+    </ul>
+  </section>
+
+  <!-- 6. Contact Support -->
+  <section class="card" id="contact">
+    <h2><span class="ico">💌</span>6. Contact Support</h2>
+    <p>If you have any questions, encounter issues with account deletion, or need assistance, our support team is here to assist you:</p>
+    <p>
+      <strong>Support Email:</strong> <a href="mailto:rishimagicbag03@gmail.com">rishimagicbag03@gmail.com</a><br>
+      <strong>Subject line:</strong> <em>“Delete my data”</em> or <em>“KidsPro Account Deletion Request”</em>
+    </p>
+    <p style="margin-top: 14px;">
+      <a class="btn" href="mailto:rishimagicbag03@gmail.com?subject=Delete%20my%20data&body=Hello%20KidsPro%20Support,%0D%0A%0D%0APlease%20permanently%20delete%20my%20KidsPro%20account%20and%20all%20associated%20data.%0D%0A%0D%0ARegistered%20Email:%20">
+        Email Support Directly
+      </a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Kids Pro. Made with ❤️ for little explorers.</p>
+  <a href="/">Privacy Policy</a> · <a href="#top" onclick="window.scrollTo({top:0});return false">Back to top ↑</a>
+</footer>
+
+<script>
+  function handleDeletionSubmit(event) {
+    event.preventDefault();
+    var email = document.getElementById('userEmail').value.trim();
+    var username = document.getElementById('userName').value.trim();
+    var reason = document.getElementById('deleteReason').value.trim();
+    var confirmed = document.getElementById('confirmCheckbox').checked;
+
+    if (!email || !confirmed) {
+      alert('Please provide your registered email address and confirm the deletion acknowledgment.');
+      return;
+    }
+
+    var subject = encodeURIComponent('KidsPro Account Deletion Request - ' + email);
+    var bodyText = 'Dear KidsPro Support Team,\n\n' +
+      'I am requesting the permanent deletion of my KidsPro account and all associated personal data in accordance with the KidsPro Data Deletion Policy.\n\n' +
+      'ACCOUNT DETAILS:\n' +
+      '- Registered Email: ' + email + '\n' +
+      (username ? '- Username / Profile: ' + username + '\n' : '') +
+      (reason ? '- Reason for Deletion: ' + reason + '\n' : '- Reason for Deletion: None specified\n') +
+      '- Confirmation: I confirm that I am the account owner or guardian and authorize the permanent deletion of this account and all associated data.\n' +
+      '- Request Date: ' + new Date().toISOString() + '\n\n' +
+      'Please process this request within 30 days and confirm via email once completed.\n\n' +
+      'Thank you.';
+
+    var mailtoUrl = 'mailto:rishimagicbag03@gmail.com?subject=' + subject + '&body=' + encodeURIComponent(bodyText);
+
+    // Show honest feedback to the user
+    var feedbackEl = document.getElementById('formFeedback');
+    feedbackEl.style.display = 'block';
+    feedbackEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+    // Open user's email client with pre-filled request
+    window.location.href = mailtoUrl;
+  }
+</script>
+</body>
+</html>
