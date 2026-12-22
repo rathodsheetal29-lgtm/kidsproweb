@@ -2,7 +2,7 @@
   "hosting": {
     "site": "kidspro-f2e8c",
     "public": "public",
-    "cleanUrls": true,
+    "cleanUrls": false,
     "rewrites": [
       {
         "source": "/delete-account",
